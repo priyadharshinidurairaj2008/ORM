@@ -47,8 +47,9 @@ class CourseRegistration(models.Model):
 ~~~
 
 ## OUTPUT
-![alt text](<courseproject/courseapp/Screenshot 2026-12-08 210507.png>)
+
 ![alt text](<courseproject/Screenshot 2026-12-08 210507.png>)
+![alt text](<courseproject/Screenshot 2026-12-08 194645.png>)
 ![alt text](<courseproject/Screenshot 2026-12-08 201245.png>)
 ![alt text](<courseproject/Screenshot 2026-12-08 210110.png>)
 
