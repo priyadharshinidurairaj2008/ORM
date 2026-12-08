@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Course Registration System</title>
+</head>
+<body>
+
+    <h1>Course Registration System</h1>
+
+    <a href="/add/">Register New Student</a>
+
+    <h2>Registered Students Details</h2>
+
+    <table border="1" cellpadding="10">
+        <tr>
+            <th>ID</th>
+            <th>Student Name</th>
+            <th>Register Number</th>
+            <th>Email</th>
+            <th>Department</th>
+            <th>Course Name</th>
+            <th>Semester</th>
+        </tr>
+
+        {% for student in students %}
+        <tr>
+            <td>{{ student.registration_id }}</td>
+            <td>{{ student.student_name }}</td>
+            <td>{{ student.register_number }}</td>
+            <td>{{ student.email }}</td>
+            <td>{{ student.department }}</td>
+            <td>{{ student.course_name }}</td>
+            <td>{{ student.semester }}</td>
+        </tr>
+        {% endfor %}
+
+    </table>
+
+</body>
+</html>
